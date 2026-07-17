@@ -202,6 +202,6 @@ Trading involves significant financial risk. Always perform your own analysis be
 
 ## Author
 
-**UG**
+**uxG**
 
 Made with ❤️ using Pine Script v6.
